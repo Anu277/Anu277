@@ -1,13 +1,14 @@
 # 💫 About Me:
 <p align="left"><img width="50%" src="https://i.imgur.com/2iWhF8S.gif"></p>
 
-🤖 Basically a forward-deployed engineer for GenAI: agentic RAG, LangGraph pipelines, local LLM inference with llama.cpp/whisper.cpp, I show up and ship it.<br>
+🤖GenAI / AI Engineer building agentic systems, RAG pipelines, and local AI applications. I like taking ideas from “can we build this?” to something that actually runs
+=) Agentic RAG, LangGraph pipelines, local LLM inference with llama.cpp/whisper.cpp, I show up and ship it.<br>
 🎥 Also a Machine Learning Engineer for computer vision & video understanding: self-supervised video models (V-JEPA), object detection (YOLO), shipped via TensorRT/DeepStream.<br>
 💬 Ask me about PyTorch, YOLO/DINOv2/SAM, TensorRT/ONNX, LangChain/LangGraph, FastAPI, or MERN.<br>
 📫 Reach me at **anuragbheemani.27@gmail.com**<br>
 📍 **Telangana, India**<br>
-👨‍💻 Portfolio: [anu27.co](https://anu27.co)<br>
-⚡ Fun Fact: I photograph sunsets by day, argue with CUDA memory leaks by night. One of them always ends better. 📸🔥<br>
+👨‍💻 Portfolio: [anu277](https://anu277.github.io/)<br>
+⚡ Fun Fact: I photograph sunsets by day, argue with chatgpt, burn my gpu and CUDA memory leaks by night. One of them always ends better. 📸🔥<br>
 
 ---
 
