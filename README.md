@@ -34,6 +34,16 @@
 - 🧠 **AI Engineer** @ Eizen AI · *Nov 2025 – Jul 2026*
 - 🌐 **Web Developer Intern** @ GLOOMDEV · *Jul 2024 – Dec 2024*
 
+### 🏅 Achievements & Certifications
+
+- 🏆 **Exceptional Intern of the Month** · *GLOOMDEV*
+- 👥 **Led a 24-member team** across 6 project groups · *College technical fest*
+- 📜 **[Code Unnati Advanced Course](https://drive.google.com/file/d/1wbq4gSafAEdQ8Fq74S5OwDZbycsxzcCb/view)** (ML, IoT, DL, CV) · *Edunet Foundation*
+- 📜 **[Code Unnati Innovation Marathon 2024–25](https://drive.google.com/file/d/1YULfXqW5KLUrtNfud2i5CITeROi_O3z0/view)** · *Edunet Foundation*
+- 📜 **[Web Development Internship](https://drive.google.com/file/d/1HWeYpTqG71zko_UJBzviO1OH7-HHlHtv/view)** · *GLOOMDEV*
+- 📜 **[React Bootcamp](https://verify.letsupgrade.in/certificate/LUERJSMAY1241015)** · *LetsUpgrade × NSDC*
+- 📜 **[Java (Basic)](https://www.hackerrank.com/certificates/89E01FD71A43)** · *HackerRank*
+
 ### 🧰 Skills
 
 **🤖 AI & LLMs**<br/>
